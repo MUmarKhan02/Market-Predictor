@@ -1,0 +1,13 @@
+,mae_log_vol,tickers_beating_HAR,assets
+Last week,0.48629737059907713,0/12,stocks
+EWMA,0.40089344357434015,3/12,stocks
+HAR (linear),0.39194709547849904,0/12,stocks
+Gradient boosting,0.3868910922942489,9/12,stocks
+Ridge,0.37940690393291104,9/12,stocks
+Random forest,0.3856509144615354,8/12,stocks
+Last week,0.5420909063823206,0/6,crypto
+EWMA,0.43199125094843344,1/6,crypto
+HAR (linear),0.403075165896392,0/6,crypto
+Gradient boosting,0.3983622353198792,5/6,crypto
+Ridge,0.3981841269339233,3/6,crypto
+Random forest,0.4152048591486517,2/6,crypto

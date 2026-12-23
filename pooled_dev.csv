@@ -1,0 +1,21 @@
+model,mae,direction,tickers_beating,assets,inputs
+No change,0.03536626624586133,,,stocks,own price only
+Gradient boosting,0.03626535800602184,0.51,2/12,stocks,own price only
+Ridge,0.03628935150392707,0.4998989898989899,1/12,stocks,own price only
+Random forest,0.03699443824462534,0.4917171717171717,0/12,stocks,own price only
+Always up,,0.5673737373737374,,stocks,own price only
+No change,0.03536626624586133,,,stocks,plus market
+Gradient boosting,0.03727245768656574,0.5104040404040404,0/12,stocks,plus market
+Ridge,0.03800286401505876,0.4917171717171717,0/12,stocks,plus market
+Random forest,0.03894466055382856,0.4954545454545455,0/12,stocks,plus market
+Always up,,0.5673737373737374,,stocks,plus market
+No change,0.07745446978612265,,,crypto,own price only
+Gradient boosting,0.08049423496559387,0.5172458172458172,0/6,crypto,own price only
+Ridge,0.08071088498845415,0.49047619047619045,0/6,crypto,own price only
+Random forest,0.0846170258212957,0.5091377091377092,0/6,crypto,own price only
+Always up,,0.49472329472329474,,crypto,own price only
+No change,0.07745446978612265,,,crypto,plus market
+Gradient boosting,0.08593138619316845,0.5178893178893179,0/6,crypto,plus market
+Ridge,0.0855767902491477,0.49562419562419563,0/6,crypto,plus market
+Random forest,0.09506141294273461,0.5141570141570142,0/6,crypto,plus market
+Always up,,0.49472329472329474,,crypto,plus market
