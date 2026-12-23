@@ -28,3 +28,8 @@ table { width:100%; border-collapse:collapse; margin:8px 0; } th, td { text-alig
 .matches { flex-direction:column; } .chips.matches button { text-align:left; border-radius:8px; padding:7px 12px; font-size:13px; }
 select { font:inherit; background:#121925; color:#e6ebf2; border:1px solid #243044; border-radius:8px; padding:6px 10px; }
 tbody tr { cursor:pointer; } tr.picked { background:#ffffff0d; } button.link { border:0; padding:0; color:inherit; }
+/* both columns end on the same line: the charts absorb any height difference */
+.split > .card, .results > .card:last-child { display:flex; flex-direction:column; }
+.results > .card:last-child { flex:1 0 auto; }
+.split > .card > .recharts-responsive-container:not(:last-child),
+.results > .card:last-child > .recharts-responsive-container { flex:1 0 260px; }
